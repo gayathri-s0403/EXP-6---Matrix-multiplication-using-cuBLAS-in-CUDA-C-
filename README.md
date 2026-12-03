@@ -199,7 +199,7 @@ int main() {
 ```
 
 # OUTPUT:
-<img width="288" height="140" alt="pca6 1" src="https://github.com/user-attachments/assets/0dc7739d-18d0-4d53-850f-071dadbc51b4" />
+![image](https://github.com/user-attachments/assets/99ce0b03-2ff6-4871-906e-22c435ce19ed)
 
 
 # RESULT:
